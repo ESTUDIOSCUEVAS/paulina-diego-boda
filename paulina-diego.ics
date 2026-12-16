@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eventos Digitales MX//Boda//ES
+BEGIN:VEVENT
+UID:paulina-diego-20270515@eventosdigitalesmx
+DTSTAMP:20261215T220000Z
+DTSTART:20270515T160000Z
+SUMMARY:Boda de Paulina y Diego - ceremonia
+LOCATION:Cedro de la Manzana\, San José del Rincón\, Estado de México
+DESCRIPTION:Ceremonia 10:00 a. m.\nRecepción 1:00 p. m.
+END:VEVENT
+END:VCALENDAR
